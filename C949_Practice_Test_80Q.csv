@@ -1,0 +1,79 @@
+type,question,correct,wrong1,wrong2,wrong3
+mc,What is the Big-O time complexity of accessing an array index?,O(1),O(n),O(log n),O(n^2)
+mc,What is worst-case Big-O for linear search?,O(n),O(1),O(log n),O(n log n)
+mc,Binary search requires what condition?,Sorted data,Random data,Linked list,Unsorted data
+mc,Binary search time complexity?,O(log n),O(n),O(1),O(n^2)
+mc,Two sequential loops each n times equals?,O(n),O(n^2),O(log n),O(2^n)
+mc,Nested loops n by n equals?,O(n^2),O(n),O(log n),O(n log n)
+mc,Simplify Big-O n^2+10n+50,O(n^2),O(n),O(log n),O(1)
+mc,Simplify Big-O 5n+200,O(n),O(n^2),O(log n),O(1)
+mc,Highest precedence operator?,**,*,+,-
+mc,Result of (10+5)*3-4/2,43,41,45,47
+mc,Operators same precedence evaluate?,Left to right,Right to left,Random,Multiply first
+mc,Result of 10-6/3*2,6,2,4,8
+mc,Stack rule?,LIFO,FIFO,Random,Sorted
+mc,Stack remove operation?,Pop,Push,Peek,Enqueue
+mc,Stack read top operation?,Peek,Push,Pop,Dequeue
+mc,Queue rule?,FIFO,LIFO,Random,Sorted
+mc,Queue add operation?,Enqueue,Push,Pop,Peek
+mc,Queue remove operation?,Dequeue,Push,Peek,Pop
+mc,Deque special feature?,Both ends,Front only,Back only,Random index
+mc,Max heap root value?,Largest,Smallest,Middle,Random
+mc,Inorder traversal order?,Left Root Right,Root Left Right,Left Right Root,Random
+mc,Preorder traversal order?,Root Left Right,Left Root Right,Left Right Root,Random
+mc,Postorder traversal order?,Left Right Root,Root Left Right,Left Root Right,Random
+mc,BST smaller values go where?,Left,Right,Root,Anywhere
+mc,BST larger values go where?,Right,Left,Root,Anywhere
+mc,Fast random index access?,Array,Linked List,Queue,Heap
+mc,Sequential traversal required?,Linked List,Array,Heap,Hash
+mc,Linked list nodes use?,Pointers,Indexes,Hashes,Stacks
+mc,Two direction traversal list?,Doubly linked list,Singly linked list,Array,Heap
+mc,Singly linked node contains?,Data and next,Only data,Index,Key
+mc,Linked list access time?,O(n),O(1),O(log n),O(n^2)
+mc,Array access time?,O(1),O(n),O(log n),O(n^2)
+mc,Linked list faster for?,Insert middle,Random access,Sorting,Searching
+mc,Min heap root value?,Smallest,Largest,Middle,Random
+mc,Priority queues use?,Heap,Array,Stack,Queue
+tf,BST always perfectly balanced,False,True,True,True
+tf,Arrays use contiguous memory,True,False,False,False
+tf,Stacks can use arrays or lists,True,False,False,False
+tf,Queues remove in order added,True,False,False,False
+mc,Bubble sort swaps?,Adjacent elements,Halves,Random,Largest first
+mc,Merge sort divides?,Into halves,Into thirds,Random,Reverse
+mc,Selection sort selects?,Smallest element,Largest element,Middle,Random
+mc,Insertion sort builds?,Sorted portion,Heap,Tree,Queue
+mc,Average merge sort complexity?,O(n log n),O(n),O(n^2),O(log n)
+mc,Worst bubble sort complexity?,O(n^2),O(n),O(log n),O(n log n)
+mc,Best linear search complexity?,O(1),O(n),O(log n),O(n^2)
+mc,Worst linear search complexity?,O(n),O(1),O(log n),O(n^2)
+mc,Worst binary search complexity?,O(log n),O(n),O(1),O(n^2)
+mc,Binary search step does?,Halves search,Sorts list,Swaps,Adds
+mc,Recursion is?,Function calls itself,Loop,Sort,Tree
+mc,Recursion stops with?,Base case,Heap,Queue,Hash
+mc,Factorial(0)?,1,0,Error,Undefined
+mc,Key value pairs use?,Hash table,Stack,Queue,Heap
+mc,Hash collision means?,Same index,Two arrays,Stack full,Queue empty
+mc,Average hash lookup?,O(1),O(n),O(log n),O(n^2)
+tf,Quicksort always O(n log n),False,True,True,True
+tf,Merge sort worst O(n log n),True,False,False,False
+tf,Base case prevents infinite recursion,True,False,False,False
+mc,ADT means?,Behavior not implementation,Hardware,Algorithm,Memory
+mc,ADT example?,Stack,Pointer,Index,Variable
+mc,Push does what?,Add top,Remove top,View top,Remove front
+mc,Dequeue removes?,Front,Back,Top,Middle
+mc,popBack removes?,Back,Front,Top,Middle
+mc,pushFront adds?,Front,Back,Top,Middle
+mc,Output count=0 while<3 count+=1 print(count)?,3,0,1,2
+mc,Output for i in range(3)?,0 1 2,1 2 3,0 1 2 3,3 2 1
+mc,Loop range(n) runs?,n,n-1,log n,n^2
+mc,Nested n loops Big-O?,O(n^2),O(n),O(log n),O(n log n)
+mc,Sequential loops Big-O?,O(n),O(n^2),O(log n),O(n log n)
+mc,Divide by 2 repeatedly Big-O?,O(log n),O(n),O(n^2),O(1)
+mc,Traversal 5 10 20?,Inorder,Preorder,Postorder,Level
+mc,Traversal 10 5 20?,Preorder,Postorder,Inorder,Level
+mc,Traversal 5 20 10?,Postorder,Preorder,Inorder,Level
+mc,Push5 push10 pop top?,5,10,None,0
+mc,Enqueue5 enqueue10 dequeue front?,10,5,None,0
+tf,Deque supports both ends,True,False,False,False
+tf,Binary search faster large sorted,True,False,False,False
+tf,O(n) grows faster than O(log n),True,False,False,False

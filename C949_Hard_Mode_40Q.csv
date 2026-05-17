@@ -1,0 +1,41 @@
+type,question,correct,wrong1,wrong2,wrong3
+mc,Big-O of for i in n: while j>1 j=j/2,O(n log n),O(n),O(log n),O(n^2)
+mc,Big-O of while n>1 n=n/2,O(log n),O(n),O(n log n),O(1)
+mc,Big-O n+n^2+n log n,O(n^2),O(n),O(n log n),O(log n)
+mc,Which grows fastest?,O(2^n),O(n^2),O(n log n),O(n)
+mc,Binary search best case,O(1),O(log n),O(n),O(n^2)
+mc,Binary search worst case,O(log n),O(1),O(n),O(n^2)
+mc,Result 2+3*4**2,50,20,100,40
+mc,Result 18/3*2,12,3,6,9
+mc,Stack push1 push2 pop push3 top,3,2,1,0
+mc,Queue en1 en2 de en3 front,2,1,3,0
+mc,Deque pushFront1 pushBack2 popFront,1,2,None,0
+mc,Traversal root8 left3 right10 inorder,3 8 10,8 3 10,3 10 8,10 8 3
+mc,Traversal root8 left3 right10 preorder,8 3 10,3 8 10,3 10 8,10 8 3
+mc,Traversal root8 left3 right10 postorder,3 10 8,8 3 10,3 8 10,10 8 3
+mc,Linked list search Big-O,O(n),O(1),O(log n),O(n log n)
+mc,Array insert middle Big-O,O(n),O(1),O(log n),O(n log n)
+mc,Hash worst lookup,O(n),O(1),O(log n),O(n log n)
+mc,Heap always true,Parent>=children maxheap,Sorted,Balanced,Sequential
+mc,Recursion missing base case,Infinite recursion,Compile error,Stops,Returns0
+mc,ADT describes,Behavior,Memory,Hardware,Speed
+mc,for i range n for j range5,O(n),O(n^2),O(log n),O(n log n)
+mc,while i<n i=i*2,O(log n),O(n),O(n^2),O(1)
+mc,Binary search halves list,True,False,False,False
+mc,Stack order,LIFO,FIFO,Random,Sorted
+mc,Queue order,FIFO,LIFO,Random,Sorted
+mc,Deque allows,Both ends,Front only,Back only,None
+mc,Simplify 3n^2+5n,O(n^2),O(n),O(log n),O(1)
+mc,Simplify 100n,O(n),O(n^2),O(log n),O(1)
+mc,Traversal LeftRightRoot,Postorder,Preorder,Inorder,Level
+mc,Traversal RootLeftRight,Preorder,Inorder,Postorder,Level
+mc,Traversal LeftRootRight,Inorder,Preorder,Postorder,Level
+mc,Binary search requires sorted,True,False,False,False
+mc,Pop removes,Top stack,Front queue,Back deque,Random
+mc,Peek returns,Top stack,Removes top,Front queue,Back deque
+mc,Worst bubble sort,O(n^2),O(n),O(log n),O(n log n)
+mc,Merge worst,O(n log n),O(n^2),O(n),O(log n)
+mc,Divide problem recursion,O(log n),O(n),O(n^2),O(1)
+mc,Sequential loops,O(n),O(n^2),O(log n),O(1)
+mc,Nested loops,O(n^2),O(n),O(log n),O(n log n)
+mc,O(log n) vs O(n) fastest,O(log n),O(n),Same,Depends
