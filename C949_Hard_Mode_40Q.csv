@@ -21,7 +21,7 @@ mc,Recursion missing base case,Infinite recursion,Compile error,Stops,Returns0
 mc,ADT describes,Behavior,Memory,Hardware,Speed
 mc,for i range n for j range5,O(n),O(n^2),O(log n),O(n log n)
 mc,while i<n i=i*2,O(log n),O(n),O(n^2),O(1)
-mc,Binary search halves list,True,False,False,False
+tf,Binary search halves list,True,False,False,False
 mc,Stack order,LIFO,FIFO,Random,Sorted
 mc,Queue order,FIFO,LIFO,Random,Sorted
 mc,Deque allows,Both ends,Front only,Back only,None
@@ -30,7 +30,7 @@ mc,Simplify 100n,O(n),O(n^2),O(log n),O(1)
 mc,Traversal LeftRightRoot,Postorder,Preorder,Inorder,Level
 mc,Traversal RootLeftRight,Preorder,Inorder,Postorder,Level
 mc,Traversal LeftRootRight,Inorder,Preorder,Postorder,Level
-mc,Binary search requires sorted,True,False,False,False
+tf,Binary search requires sorted,True,False,False,False
 mc,Pop removes,Top stack,Front queue,Back deque,Random
 mc,Peek returns,Top stack,Removes top,Front queue,Back deque
 mc,Worst bubble sort,O(n^2),O(n),O(log n),O(n log n)
